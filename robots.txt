@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://duckgogojc.com/sitemap.xml
